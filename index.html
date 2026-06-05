@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prevel · Premoldeados Villa Elisa — Cercos y muros de hormigón</title>
+<meta name="description" content="Prevel — Premoldeados Villa Elisa. Fabricación y colocación de cercos, muros, pérgolas, alambrados y soluciones a medida en hormigón. La Plata, Villa Elisa, City Bell y alrededores.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Anton&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme:{ extend:{
+    colors:{
+      forest:'rgb(var(--forest) / <alpha-value>)',
+      'forest-deep':'rgb(var(--forest-deep) / <alpha-value>)',
+      sage:'rgb(var(--sage) / <alpha-value>)',
+      concrete:'rgb(var(--concrete) / <alpha-value>)',
+      'concrete-2':'rgb(var(--concrete-2) / <alpha-value>)',
+      paper:'rgb(var(--paper) / <alpha-value>)',
+      ink:'rgb(var(--ink) / <alpha-value>)',
+      muted:'rgb(var(--muted) / <alpha-value>)',
+    },
+    fontFamily:{ display:['Archivo','sans-serif'], body:['Poppins','sans-serif'] },
+    maxWidth:{ wrap:'1200px' }
+  }}
+}
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header id="header">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8 h-[68px] flex items-center justify-between gap-4">
+    <a href="#inicio" class="pv-logo" style="font-size:1.45rem" aria-label="Prevel inicio">
+      <span>PRE</span><span class="pv-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>VEL</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8">
+      <a class="nav-link" href="#nosotros">Quiénes somos</a>
+      <a class="nav-link" href="#ventajas">Ventajas</a>
+      <a class="nav-link" href="#catalogo">Catálogo</a>
+      <a class="nav-link" href="#trabajos">Trabajos</a>
+      <a class="nav-link" href="#contacto">Contacto</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a data-wa class="btn btn-wa hidden sm:inline-flex text-sm" target="_blank" rel="noopener">WhatsApp</a>
+      <button id="burger" class="lg:hidden w-11 h-11 grid place-items-center rounded-full border-2 border-ink/15" aria-label="Abrir menú">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile nav -->
+<div id="mnav" class="mnav">
+  <div class="flex items-center justify-between mb-6">
+    <span class="pv-logo is-light" style="font-size:1.5rem"><span>PRE</span><span class="pv-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>VEL</span></span>
+    <button id="mnav-close" class="w-11 h-11 grid place-items-center rounded-full border-2 border-white/25 text-white" aria-label="Cerrar menú">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <a href="#nosotros">Quiénes somos</a>
+  <a href="#ventajas">Ventajas</a>
+  <a href="#catalogo">Catálogo</a>
+  <a href="#trabajos">Trabajos</a>
+  <a href="#contacto">Contacto</a>
+  <a data-wa target="_blank" rel="noopener" class="btn btn-wa mt-6 text-base">Escribinos por WhatsApp</a>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section id="inicio" class="relative min-h-[88vh] flex items-center overflow-hidden text-paper">
+  <div class="absolute inset-0">
+    <img src="assets/hero-paneles.jpg" alt="Premoldeados de hormigón apilados" class="w-full h-full object-cover">
+    <div class="absolute inset-0" style="background:linear-gradient(105deg, rgb(var(--forest-deep) / var(--hero-overlay)) 0%, rgb(var(--forest-deep) / calc(var(--hero-overlay) * 0.7)) 55%, rgb(var(--forest) / calc(var(--hero-overlay) * 0.45)) 100%)"></div>
+  </div>
+  <div class="relative max-w-wrap mx-auto px-5 sm:px-8 py-28 sm:py-32 w-full">
+    <div class="max-w-3xl">
+      <div class="reveal in inline-flex items-center gap-2 text-paper/90 eyebrow mb-6">
+        <span class="w-8 h-[2px] bg-paper/70"></span> Premoldeados Villa Elisa · desde 2026
+      </div>
+      <h1 class="reveal in text-[clamp(2.6rem,7vw,5.4rem)] uppercase mb-6">
+        Cercos<br>premoldeados<br><span style="color:rgb(var(--sage));-webkit-text-stroke:0">de hormigón</span>
+      </h1>
+      <p class="reveal in text-lg sm:text-xl text-paper/85 max-w-xl mb-9 leading-relaxed">
+        Fabricación y colocación propia. Soluciones resistentes, de rápida instalación
+        y bajo mantenimiento.
+      </p>
+      <div class="reveal in flex flex-wrap gap-3 mb-10">
+        <a href="#catalogo" class="btn btn-wa">Ver catálogo</a>
+        <a data-wa target="_blank" rel="noopener" class="btn btn-outline-light">Pedir presupuesto</a>
+      </div>
+      <div class="reveal in flex flex-wrap items-center gap-x-3 gap-y-1 text-paper/80 text-sm">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 1 1 14 0c0 5.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span><b class="font-semibold text-paper">Villa Elisa,</b> La Plata, Buenos Aires</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- specs strip -->
+<section class="bg-forest text-paper">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8 py-8 sm:py-9 grid grid-cols-2 md:grid-cols-4 gap-7 sm:gap-8">
+    <div class="spec reveal"><b>Paneles de hormigón</b><span>Placas de 190x40 cm</span></div>
+    <div class="spec reveal"><b>Alambrados</b><span>Distintos tejidos, realizados a medida</span></div>
+    <div class="spec reveal"><b>2,4 m</b><span>Altura máxima de muro</span></div>
+    <div class="spec reveal"><b>100%</b><span>Fabricación propia</span></div>
+  </div>
+</section>
+
+<!-- ===================== QUIÉNES SOMOS ===================== -->
+<section id="nosotros" class="bg-forest-deep text-paper py-20 sm:py-28">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+    <div>
+      <div class="eyebrow text-paper/60 reveal">Quiénes somos</div>
+      <h2 class="reveal text-[clamp(2.2rem,5vw,3.6rem)] uppercase mt-3 mb-5">Premoldeados<br>que duran</h2>
+      <hr class="heading-rule text-paper/30 max-w-[120px] mb-7 reveal">
+      <div class="space-y-5 text-paper/85 text-[17px] leading-relaxed reveal">
+        <p>Somos una empresa dedicada a la <b class="text-paper font-semibold">fabricación y colocación de premoldeados de hormigón</b> y alambrados para cerramientos exteriores. Desarrollamos productos resistentes, funcionales y de rápida instalación.</p>
+        <p>Ofrecemos muros premoldeados, pérgolas, alambrados, portones, baldosas, postes, parasoles, topes para autos y soluciones personalizadas. Todos nuestros productos son de fabricación propia y se adaptan a las necesidades del cliente.</p>
+        <p>Brindamos soluciones confiables, con buenas terminaciones, bajo mantenimiento y una excelente relación precio–calidad.</p>
+      </div>
+      <div class="flex flex-wrap gap-2.5 mt-8 reveal">
+        <span class="tag tag-order">Fabricación propia</span>
+        <span class="tag tag-order">Bajo mantenimiento</span>
+        <span class="tag tag-order">Soluciones a medida</span>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="rounded-[var(--radius)] overflow-hidden shadow-2xl ring-1 ring-white/10">
+        <img src="assets/muro-blanco-jardin.jpg" alt="Cerramiento perimetral premoldeado en jardín" class="w-full h-[clamp(320px,46vh,520px)] object-cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VENTAJAS ===================== -->
+<section id="ventajas" class="texture-concrete bg-concrete py-20 sm:py-28">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8 relative">
+    <div class="max-w-2xl reveal">
+      <div class="eyebrow text-sage">Por qué hormigón</div>
+      <h2 class="text-[clamp(2rem,4.6vw,3.3rem)] uppercase mt-3 mb-5">Ventajas del hormigón premoldeado</h2>
+      <p class="text-[17px] text-muted leading-relaxed">
+        El hormigón premoldeado permite fabricar piezas <b class="text-ink">resistentes y durables</b>, listas para instalar.
+        Sus componentes se producen previamente con medidas y diseños definidos: una tecnología versátil que se adapta a una amplia variedad de productos para exteriores.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-[0.95fr_1.05fr] gap-7 mt-12 items-stretch">
+      <div class="bg-forest text-paper rounded-[var(--radius)] p-8 sm:p-10 reveal">
+        <h3 class="text-2xl mb-6">Ventajas principales</h3>
+        <ul class="space-y-4">
+          <li class="flex gap-3 items-start"><span class="mt-1 text-sage">●</span><span class="text-[17px]"><b class="font-semibold">Durabilidad</b> y apto para exteriores.</span></li>
+          <li class="flex gap-3 items-start"><span class="mt-1 text-sage">●</span><span class="text-[17px]"><b class="font-semibold">Bajo mantenimiento.</b></span></li>
+          <li class="flex gap-3 items-start"><span class="mt-1 text-sage">●</span><span class="text-[17px]"><b class="font-semibold">Rapidez</b> de instalación.</span></li>
+          <li class="flex gap-3 items-start"><span class="mt-1 text-sage">●</span><span class="text-[17px]"><b class="font-semibold">Buena terminación.</b></span></li>
+          <li class="flex gap-3 items-start"><span class="mt-1 text-sage">●</span><span class="text-[17px]"><b class="font-semibold">Resistencia</b> y calidad estandarizada por trabajar con piezas prefabricadas.</span></li>
+        </ul>
+      </div>
+      <div class="grid grid-cols-2 gap-4 reveal">
+        <div class="rounded-[var(--radius)] overflow-hidden row-span-2"><img src="assets/panels-sky.jpg" alt="Paneles de hormigón premoldeado" class="w-full h-full object-cover min-h-[220px]"></div>
+        <div class="rounded-[var(--radius)] overflow-hidden"><img src="assets/proceso-hormigon.jpg" alt="Proceso de fabricación en hormigón" class="w-full h-full object-cover min-h-[150px]"></div>
+        <div class="rounded-[var(--radius)] overflow-hidden"><img src="assets/cerco-patio-juegos.jpg" alt="Cerramiento instalado en patio" class="w-full h-full object-cover min-h-[150px]"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CATÁLOGO ===================== -->
+<section id="catalogo" class="bg-paper py-20 sm:py-28">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-6 mb-12 reveal">
+      <div class="max-w-2xl">
+        <div class="eyebrow text-sage">Catálogo de productos</div>
+        <h2 class="text-[clamp(2rem,4.6vw,3.3rem)] uppercase mt-3 mb-4">Modelos de muros y cercos</h2>
+        <p class="text-[17px] text-muted leading-relaxed">
+          Sistema de columnas y paneles modulares que se encastran hasta la altura requerida. Distintas alturas, terminaciones y modelos de panel, combinables según el proyecto.
+        </p>
+      </div>
+      <a data-wa target="_blank" rel="noopener" class="btn btn-outline text-ink text-sm shrink-0">Consultar disponibilidad</a>
+    </div>
+
+    <div id="catalogo-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <!-- Soluciones varias -->
+    <div class="mt-20">
+      <div class="flex items-end justify-between gap-4 mb-8 reveal">
+        <div>
+          <div class="eyebrow text-sage">También fabricamos</div>
+          <h3 class="text-[clamp(1.6rem,3.4vw,2.4rem)] uppercase mt-2">Soluciones varias y personalizadas</h3>
+        </div>
+      </div>
+      <div id="soluciones-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
+      <p class="text-sm text-muted mt-6 reveal">Entrega e instalación sujeta a disponibilidad · Pedidos personalizados y presupuesto a medida.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRABAJOS (carrusel) ===================== -->
+<section id="trabajos" class="texture-concrete bg-concrete py-20 sm:py-28">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+      <div class="eyebrow text-sage">Obras instaladas</div>
+      <h2 class="text-[clamp(2rem,4.6vw,3.3rem)] uppercase mt-3 mb-4">Trabajos realizados</h2>
+      <p class="text-[17px] text-muted leading-relaxed">Cercos y muros premoldeados colocados en viviendas y predios de la zona.</p>
+    </div>
+  </div>
+  <div class="max-w-[1320px] mx-auto px-3 sm:px-8">
+    <div class="carousel reveal">
+      <button class="car-btn prev" aria-label="Anterior" onclick="goCar(carIndex-1)">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+      </button>
+      <div id="car-track" class="carousel-track"></div>
+      <button class="car-btn next" aria-label="Siguiente" onclick="goCar(carIndex+1)">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+    <div id="car-dots" class="car-dots"></div>
+  </div>
+</section>
+
+<!-- ===================== CONTACTO ===================== -->
+<section id="contacto" class="bg-forest-deep text-paper py-20 sm:py-28">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16">
+    <!-- info -->
+    <div>
+      <div class="eyebrow text-paper/60 reveal">Contacto</div>
+      <h2 class="text-[clamp(2rem,4.6vw,3.3rem)] uppercase mt-3 mb-6 reveal">Hablemos de<br>tu proyecto</h2>
+      <p class="text-paper/80 text-[17px] leading-relaxed max-w-md mb-9 reveal">
+        Contanos qué necesitás y te asesoramos con la mejor solución. Presupuestos a medida, sin compromiso.
+      </p>
+
+      <ul class="space-y-5 reveal">
+        <li class="flex gap-4">
+          <span class="w-11 h-11 shrink-0 grid place-items-center rounded-full bg-white/10">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-7-11a7 7 0 1 1 14 0c0 5.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </span>
+          <div><div class="font-semibold">Dirección</div>
+            <div class="text-paper/75 text-[15px]">Cno. Gral. Belgrano 842, entre 419 y 420<br>Villa Elisa, Buenos Aires</div></div>
+        </li>
+        <li class="flex gap-4">
+          <span class="w-11 h-11 shrink-0 grid place-items-center rounded-full bg-white/10">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.515 5.26l-.999 3.648 3.973-1.207z"/></svg>
+          </span>
+          <div><div class="font-semibold">Teléfono · WhatsApp</div>
+            <a data-wa target="_blank" rel="noopener" class="text-paper/75 text-[15px] hover:text-[#25D366] transition-colors">+54 9 221 561 1002</a></div>
+        </li>
+        <li class="flex gap-4">
+          <span class="w-11 h-11 shrink-0 grid place-items-center rounded-full bg-white/10">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+          </span>
+          <div><div class="font-semibold">Redes</div>
+            <a href="https://instagram.com/prevel_premoldeados" target="_blank" rel="noopener" class="text-paper/75 text-[15px] hover:text-sage transition-colors">@prevel_premoldeados</a></div>
+        </li>
+      </ul>
+
+      <div class="mt-9 rounded-[var(--radius)] overflow-hidden ring-1 ring-white/10 reveal">
+        <iframe title="Ubicación de Prevel en Villa Elisa" width="100%" height="240" style="border:0;display:block;filter:grayscale(.25) contrast(1.05)"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Camino+General+Belgrano+842+Villa+Elisa+Buenos+Aires&output=embed"></iframe>
+      </div>
+    </div>
+
+    <!-- form -->
+    <div class="reveal">
+      <form id="contact-form" class="bg-white/[0.04] border border-white/10 rounded-[var(--radius)] p-6 sm:p-8 backdrop-blur-sm">
+        <h3 class="text-2xl mb-1">Enviá tu consulta</h3>
+        
+        <div class="grid sm:grid-cols-2 gap-4">
+          <label class="block"><span class="text-sm text-paper/70 mb-1.5 block">Nombre *</span>
+            <input class="field" type="text" name="nombre" placeholder="Tu nombre" required></label>
+          <label class="block"><span class="text-sm text-paper/70 mb-1.5 block">Teléfono</span>
+            <input class="field" type="tel" name="telefono" placeholder="221 ..."></label>
+        </div>
+        <label class="block mt-4"><span class="text-sm text-paper/70 mb-1.5 block">Producto de interés</span>
+          <select class="field" name="producto"><option value="">Seleccionar…</option></select></label>
+        <label class="block mt-4"><span class="text-sm text-paper/70 mb-1.5 block">Mensaje *</span>
+          <textarea class="field" name="mensaje" rows="4" placeholder="Contanos en que podemos ayudarte" required></textarea></label>
+        <p class="form-err text-[#ff9a8a] text-sm mt-3 min-h-[1.2em]"></p>
+        <button type="submit" class="btn btn-wa w-full mt-2 text-base">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.515 5.26l-.999 3.648 3.973-1.207z"/></svg>
+          Enviar por WhatsApp
+        </button>
+        <div class="form-ok items-center gap-2 text-sage text-sm mt-4" style="display:none">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          ¡Listo! Si no se abrió WhatsApp, escribinos al +54 9 221 561 1002.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="bg-forest text-paper/70">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8 py-12 grid gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div>
+      <span class="pv-logo is-light" style="font-size:1.6rem"><span>PRE</span><span class="pv-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>VEL</span></span>
+      <p class="mt-4 text-sm max-w-xs">Premoldeados Villa Elisa. Cercos, muros y soluciones de hormigón de fabricación propia.</p>
+    </div>
+    <div>
+      <div class="font-display font-bold text-paper uppercase text-sm tracking-wider mb-3">Secciones</div>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#nosotros" class="hover:text-paper">Quiénes somos</a></li>
+        <li><a href="#ventajas" class="hover:text-paper">Ventajas</a></li>
+        <li><a href="#catalogo" class="hover:text-paper">Catálogo</a></li>
+        <li><a href="#trabajos" class="hover:text-paper">Trabajos</a></li>
+        <li><a href="#contacto" class="hover:text-paper">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="font-display font-bold text-paper uppercase text-sm tracking-wider mb-3">Contacto</div>
+      <ul class="space-y-2 text-sm">
+        <li><a data-wa target="_blank" rel="noopener" class="hover:text-paper">+54 9 221 561 1002</a></li>
+        <li><a href="https://instagram.com/prevel_premoldeados" target="_blank" rel="noopener" class="hover:text-paper">@prevel_premoldeados</a></li>
+        <li>Cno. Gral. Belgrano 842, Villa Elisa</li>
+        <li>La Plata · Villa Elisa · City Bell</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="max-w-wrap mx-auto px-5 sm:px-8 py-5 text-xs flex flex-wrap gap-2 justify-between">
+      <span>© 2026 Prevel — Premoldeados Villa Elisa. Todos los derechos reservados.</span>
+      <span>Fabricación y colocación propia</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a data-wa target="_blank" rel="noopener" class="wa-fab" aria-label="Escribinos por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.515 5.26l-.999 3.648 3.973-1.207zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<!-- Tweaks panel -->
+<div id="twk">
+  <div class="hd"><b>Tweaks · Prevel</b><button id="twk-x" aria-label="Cerrar">✕</button></div>
+  <div class="bd" id="twk-bd"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
