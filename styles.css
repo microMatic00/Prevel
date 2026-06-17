@@ -84,9 +84,64 @@ section{scroll-margin-top:84px}
   box-shadow:0 1px 2px rgba(26,31,23,.06), 0 18px 40px -28px rgba(26,31,23,.4);
   border:1px solid rgba(26,31,23,.06);transition:transform .25s ease, box-shadow .25s ease;}
 .card:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(26,31,23,.06), 0 28px 54px -26px rgba(26,31,23,.5)}
-.card-media{aspect-ratio:16/10;overflow:hidden;background:rgb(var(--concrete-2))}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:rgb(var(--concrete-2));position:relative}
 .card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .card:hover .card-media img{transform:scale(1.05)}
+.card-view-hint{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:.5em;
+  background:rgba(26,31,23,.45);color:#fff;
+  font-family:var(--font-display);font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;
+  opacity:0;transition:opacity .28s ease;pointer-events:none;
+}
+.card:hover .card-view-hint{opacity:1}
+
+/* ---------- Product Modal ---------- */
+.modal-overlay{
+  position:fixed;inset:0;z-index:80;
+  background:rgba(26,31,23,.75);
+  backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);
+  display:flex;align-items:center;justify-content:center;
+  padding:12px;
+  opacity:0;pointer-events:none;
+  transition:opacity .28s ease;
+}
+.modal-overlay.open{opacity:1;pointer-events:auto}
+.modal-box{
+  background:rgb(var(--paper));
+  border-radius:var(--radius);
+  width:100%;max-width:860px;
+  max-height:92vh;
+  overflow:hidden;overflow-y:auto;
+  position:relative;
+  box-shadow:0 32px 80px rgba(0,0,0,.42);
+  transform:translateY(28px) scale(.97);
+  transition:transform .34s cubic-bezier(.2,.7,.2,1);
+}
+.modal-overlay.open .modal-box{transform:none}
+.modal-close{
+  position:sticky;top:12px;float:right;margin:12px 12px 0 0;z-index:5;
+  width:40px;height:40px;border-radius:999px;border:0;
+  background:rgba(26,31,23,.1);color:rgb(var(--ink));cursor:pointer;
+  display:grid;place-items:center;transition:background .18s;flex-shrink:0;
+}
+.modal-close:hover{background:rgba(26,31,23,.2)}
+.modal-inner{display:grid;clear:both}
+@media(min-width:600px){.modal-inner{grid-template-columns:54% 46%}}
+.modal-media{background:rgb(var(--concrete-2));overflow:hidden}
+.modal-main-img{aspect-ratio:4/3;overflow:hidden}
+.modal-main-img img{width:100%;height:100%;object-fit:cover;transition:opacity .22s ease}
+.modal-thumbs{display:flex;gap:8px;padding:10px 12px;overflow-x:auto;scrollbar-width:none}
+.modal-thumbs::-webkit-scrollbar{display:none}
+.modal-thumb{
+  flex-shrink:0;width:68px;height:50px;border-radius:9px;overflow:hidden;cursor:pointer;
+  border:2.5px solid transparent;transition:border-color .18s,opacity .18s;opacity:.65;
+}
+.modal-thumb.active,.modal-thumb:hover{border-color:rgb(var(--sage));opacity:1}
+.modal-thumb img{width:100%;height:100%;object-fit:cover}
+.modal-info{padding:22px 24px 28px;display:flex;flex-direction:column;gap:14px}
+@media(min-width:600px){.modal-info{padding:32px 30px 36px;justify-content:center}}
+.modal-product-name{font-family:var(--font-display);font-weight:800;font-size:clamp(1.45rem,2.8vw,2.1rem);line-height:1.1;margin:0}
+.modal-desc-full{font-size:15.5px;line-height:1.72;color:rgb(var(--muted));margin:0}
 
 /* striped placeholder for missing photos */
 .ph{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;

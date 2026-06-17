@@ -78,7 +78,7 @@ tailwind.config = {
   <div class="relative max-w-wrap mx-auto px-5 sm:px-8 py-28 sm:py-32 w-full">
     <div class="max-w-3xl">
       <div class="reveal in inline-flex items-center gap-2 text-paper/90 eyebrow mb-6">
-        <span class="w-8 h-[2px] bg-paper/70"></span> Premoldeados Villa Elisa · desde 2026
+        <span class="w-8 h-[2px] bg-paper/70"></span> Premoldeados Villa Elisa · desde 2010
       </div>
       <h1 class="reveal in text-[clamp(2.6rem,7vw,5.4rem)] uppercase mb-6">
         Cercos<br>premoldeados<br><span style="color:rgb(var(--sage));-webkit-text-stroke:0">de hormigón</span>
@@ -113,8 +113,9 @@ tailwind.config = {
 <section id="nosotros" class="bg-forest-deep text-paper py-20 sm:py-28">
   <div class="max-w-wrap mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
     <div>
-      <div class="eyebrow text-paper/60 reveal">Quiénes somos</div>
-      <h2 class="reveal text-[clamp(2.2rem,5vw,3.6rem)] uppercase mt-3 mb-5">Premoldeados<br>que duran</h2>
+      <!-- <div class="eyebrow text-paper/60 reveal">Quiénes somos</div>  -->
+      <h3 class="reveal text-[clamp(2.4rem,4vw,2.8rem)] uppercase mt-3 mb-5">sobre nosotros<icono class="text-ink"></h3>
+      <!-- <img src="assets/PREVEL-logo-blanco.png" alt="Logo de Prevel" class=""> -->
       <hr class="heading-rule text-paper/30 max-w-[120px] mb-7 reveal">
       <div class="space-y-5 text-paper/85 text-[17px] leading-relaxed reveal">
         <p>Somos una empresa dedicada a la <b class="text-paper font-semibold">fabricación y colocación de premoldeados de hormigón</b> y alambrados para cerramientos exteriores. Desarrollamos productos resistentes, funcionales y de rápida instalación.</p>
@@ -129,14 +130,14 @@ tailwind.config = {
     </div>
     <div class="reveal">
       <div class="rounded-[var(--radius)] overflow-hidden shadow-2xl ring-1 ring-white/10">
-        <img src="assets/muro-blanco-jardin.jpg" alt="Cerramiento perimetral premoldeado en jardín" class="w-full h-[clamp(320px,46vh,520px)] object-cover">
+        <img src="assets/cerco-ladrillos1.png" alt="Cerramiento de ladrillos premoldeado" class="w-full h-[clamp(320px,46vh,520px)] object-cover">
       </div>
     </div>
   </div>
 </section>
 
 <!-- ===================== VENTAJAS ===================== -->
-<section id="ventajas" class="texture-concrete bg-concrete py-20 sm:py-28">
+<!-- <section id="ventajas" class="texture-concrete bg-concrete py-20 sm:py-28">
   <div class="max-w-wrap mx-auto px-5 sm:px-8 relative">
     <div class="max-w-2xl reveal">
       <div class="eyebrow text-sage">Por qué hormigón</div>
@@ -165,8 +166,151 @@ tailwind.config = {
       </div>
     </div>
   </div>
-</section>
+</section> -->
+<section id="ventajas" class="texture-concrete bg-concrete py-20 sm:py-28">
+  <div class="max-w-wrap mx-auto px-5 sm:px-8 relative">
 
+    <div class="max-w-2xl reveal">
+      <div class="eyebrow text-sage">Por qué hormigón</div>
+
+      <h2 class="text-[clamp(2rem,4.6vw,3.3rem)] uppercase mt-3 mb-5">
+        Ventajas del hormigón premoldeado
+      </h2>
+
+      <p class="text-[17px] text-muted leading-relaxed">
+        El hormigón premoldeado permite fabricar piezas
+        <b class="text-ink">resistentes y durables</b>,
+        listas para instalar. Sus componentes se producen previamente con
+        medidas y diseños definidos: una tecnología versátil que se adapta a
+        una amplia variedad de productos para exteriores.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-[0.95fr_1.05fr] gap-7 mt-12 items-stretch">
+
+      <!-- COLUMNA IZQUIERDA -->
+      <div class="bg-forest text-paper rounded-[var(--radius)] p-8 sm:p-10 reveal">
+        <h3 class="text-2xl mb-6">Ventajas principales</h3>
+
+        <ul class="space-y-4">
+          <li class="flex gap-3 items-start">
+            <span class="mt-1 text-sage">●</span>
+            <span class="text-[17px]">
+              <b class="font-semibold">Durabilidad</b>
+              y apto para exteriores.
+            </span>
+          </li>
+
+          <li class="flex gap-3 items-start">
+            <span class="mt-1 text-sage">●</span>
+            <span class="text-[17px]">
+              <b class="font-semibold">Bajo mantenimiento.</b>
+            </span>
+          </li>
+
+          <li class="flex gap-3 items-start">
+            <span class="mt-1 text-sage">●</span>
+            <span class="text-[17px]">
+              <b class="font-semibold">Rapidez</b>
+              de instalación.
+            </span>
+          </li>
+
+          <li class="flex gap-3 items-start">
+            <span class="mt-1 text-sage">●</span>
+            <span class="text-[17px]">
+              <b class="font-semibold">Buena terminación.</b>
+            </span>
+          </li>
+
+          <li class="flex gap-3 items-start">
+            <span class="mt-1 text-sage">●</span>
+            <span class="text-[17px]">
+              <b class="font-semibold">Resistencia</b>
+              y calidad estandarizada por trabajar con piezas prefabricadas.
+            </span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- COLUMNA DERECHA - IMÁGENES -->
+      <div class="grid grid-cols-2 gap-4 reveal">
+
+        <!--
+          IMAGEN PRINCIPAL GRANDE
+          Cambiar lg:h-[550px] para aumentar o reducir el alto.
+        -->
+        <div
+          class="
+            rounded-[var(--radius)]
+            overflow-hidden
+            row-span-2
+            min-h-[350px]
+            lg:h-[550px]
+          "
+        >
+          <img
+            src="assets/grilla2.png"
+            alt="Paneles de hormigón premoldeado"
+            class="
+              w-full
+              h-full
+              object-cover
+              object-center
+            "
+          />
+        </div>
+
+        <!--
+          IMAGEN SUPERIOR DERECHA
+          Modificar h-[265px] para cambiar tamaño.
+        -->
+        <div
+          class="
+            rounded-[var(--radius)]
+            overflow-hidden
+            h-[265px]
+          "
+        >
+          <img
+            src="assets/triler.jpg"
+            alt="Proceso de fabricación en hormigón"
+            class="
+              w-full
+              h-full
+              object-cover
+              object-center
+            "
+          />
+        </div>
+
+        <!--
+          IMAGEN INFERIOR DERECHA
+          Modificar h-[265px] para cambiar tamaño.
+        -->
+        <div
+          class="
+            rounded-[var(--radius)]
+            overflow-hidden
+            h-[265px]
+          "
+        >
+          <img
+            src="assets/20260526_152918.jpg"
+            alt="Cerramiento instalado en patio"
+            class="
+              w-full
+              h-full
+              object-cover
+              object-center
+            "
+          />
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
 <!-- ===================== CATÁLOGO ===================== -->
 <section id="catalogo" class="bg-paper py-20 sm:py-28">
   <div class="max-w-wrap mx-auto px-5 sm:px-8">
@@ -182,6 +326,21 @@ tailwind.config = {
     </div>
 
     <div id="catalogo-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <!-- Alambrados -->
+    <div class="mt-20">
+      <div class="flex flex-wrap items-end justify-between gap-6 mb-5 reveal">
+        <div class="max-w-2xl">
+          <div class="eyebrow text-sage">Cerramientos</div>
+          <h3 class="text-[clamp(1.6rem,3.4vw,2.4rem)] uppercase mt-2 mb-3">Alambrados</h3>
+          <p class="text-[17px] text-muted leading-relaxed">
+            Instalamos alambrados en distintos tipos de tejido y alturas, sobre postes de hormigón de fabricación propia. Soluciones para uso residencial, rural y comercial.
+          </p>
+        </div>
+        <a data-wa target="_blank" rel="noopener" class="btn btn-outline text-ink text-sm shrink-0">Consultar disponibilidad</a>
+      </div>
+      <div id="alambrados-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
 
     <!-- Soluciones varias -->
     <div class="mt-20">
@@ -330,6 +489,30 @@ tailwind.config = {
 <a data-wa target="_blank" rel="noopener" class="wa-fab" aria-label="Escribinos por WhatsApp">
   <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.515 5.26l-.999 3.648 3.973-1.207zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
 </a>
+
+<!-- ===================== PRODUCT MODAL ===================== -->
+<div id="prod-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-product-name">
+  <div class="modal-box">
+    <button class="modal-close" id="modal-close" aria-label="Cerrar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal-inner">
+      <div class="modal-media">
+        <div class="modal-main-img"><img id="modal-main-img" src="" alt=""></div>
+        <div id="modal-thumbs" class="modal-thumbs"></div>
+      </div>
+      <div class="modal-info">
+        <span id="modal-tag" class="tag"></span>
+        <h2 id="modal-product-name" class="modal-product-name"></h2>
+        <p id="modal-desc-full" class="modal-desc-full"></p>
+        <a id="modal-wa-btn" class="btn btn-wa mt-2" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.515 5.26l-.999 3.648 3.973-1.207zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- Tweaks panel -->
 <div id="twk">
