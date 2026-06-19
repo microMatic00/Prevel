@@ -15,61 +15,119 @@ function waLink(detail){
 ----------------------------------------------------------------*/
 const CATALOG = [
   { nombre:"Muro símil quebracho",
-    img:"assets/similMadera2.jpeg",
-    imgs:["assets/similMadera2.jpeg","assets/similMaderaO.jpeg","assets/planta+quebracho.jpg"],
+    img:"assets/Madera1.png",
+    imgs:["assets/Madera1.png","assets/Madera2.png","assets/Madera3.png","assets/Madera4.png"],
     estado:"stock",
-    desc:"Textura símil madera de quebracho. Cálido, natural y de muy bajo mantenimiento.",
-    descFull:"Panel con textura símil madera de quebracho, fabricado en hormigón premoldeado con moldes de alta precisión que replican la veta y el color natural del quebracho. Cálido, natural y de muy bajo mantenimiento. Compatible con el sistema modular de columnas y disponible en distintas alturas para adaptarse a cada proyecto." },
-  { nombre:"Muro símil ladrillo",
-    img:"assets/muro-simil-ladrillo.jpg",
-    imgs:["assets/muro-simil-ladrillo.jpg","assets/cerco-ladrillos1.png"],
+    desc:"Textura símil madera de quebracho. Cálido, natural y de bajo mantenimiento.",
+    descFull:"Panel con textura símil madera de quebracho, fabricado en hormigón premoldeado replicando la veta y el color natural del quebracho. Cálido, natural y bajo mantenimiento. Compatible con el sistema modular de columnas y disponible en distintas alturas para adaptarse a cada proyecto." },
+  
+  
+    { nombre:"Muro símil ladrillo",
+    img:"assets/cerco-ladrillo1.png",
+    imgs:["assets/cerco-ladrillo1.png","assets/cerco-ladrillo2.png"],
     estado:"order",
-    desc:"Apariencia de ladrillo visto resuelta en hormigón premoldeado. Pedido personalizado.",
-    descFull:"Panel con apariencia de ladrillo visto, resuelto en hormigón premoldeado. Brinda una estética cálida y tradicional con la durabilidad y el bajo mantenimiento del hormigón. Cada panel replica con fidelidad la textura y el color del ladrillo. Se fabrica a pedido según las medidas y especificaciones del proyecto." },
-  { nombre:"Muro hormigón liso",
-    img:"assets/paradk.png",
-    imgs:["assets/paradk.png"],
+    desc:"Apariencia de ladrillo visto resuelta en hormigón premoldeado.",
+    descFull:"Panel con apariencia de ladrillo visto, resuelto en hormigón premoldeado. Brinda una estética cálida y tradicional con la durabilidad y el bajo mantenimiento del hormigón." },
+  
+  
+    { nombre:"Muro hormigón liso",
+    img:"assets/liso.png",
+    imgs:["assets/liso.png", "assets/liso2.png"],
     estado:"order",
     desc:"Terminación lisa y estética minimalista. Ideal para frentes contemporáneos.",
     descFull:"Panel de hormigón con terminación lisa. Estética limpia y minimalista, ideal para frentes contemporáneos y proyectos de diseño que buscan una línea sencilla y prolija. La superficie uniforme del hormigón premoldeado ofrece un acabado de calidad y gran durabilidad. Disponible en distintas alturas y compatible con el sistema modular de columnas." },
-  { nombre:"Muro símil ladrillo piedra",
-    img:"assets/muro-simil-ladrillo-piedra.jpg",
-    imgs:["assets/muro-simil-ladrillo-piedra.jpg"],
-    estado:"order",
-    desc:"Bloques símil piedra con gran textura y presencia. A medida del proyecto.",
-    descFull:"Panel con textura símil ladrillo piedra que aporta una estética robusta y natural con gran presencia visual. Fabricado en hormigón premoldeado que replica fielmente la apariencia de la piedra rústica. Se produce a medida según los requerimientos del proyecto, en distintas alturas y combinaciones de columnas." },
+  
+  
+    // { nombre:"Muro símil ladrillo piedra",
+    // img:"assets/muro-simil-ladrillo-piedra.jpg",
+    // imgs:["assets/muro-simil-ladrillo-piedra.jpg"],
+    // estado:"order",
+    // desc:"Bloques símil piedra con gran textura y presencia. A medida del proyecto.",
+    // descFull:"Panel con textura símil ladrillo piedra que aporta una estética robusta y natural con gran presencia visual. Fabricado en hormigón premoldeado que replica fielmente la apariencia de la piedra rústica. Se produce a medida según los requerimientos del proyecto, en distintas alturas y combinaciones de columnas." },
 ];
 
 const ALAMBRADOS = [
-  { nombre:"Tejido romboidal",
-    img:"assets/grilla2.png",
-    imgs:["assets/grilla2.png"],
+  { nombre:"Olímpico",
+    img:"assets/Alambrado4.png",
+    imgs:["assets/Alambrado4.png","assets/Alambrado1.png","assets/Alambrado3.png", "assets/Alambrado5.png"],
     estado:"stock",
-    desc:"El alambrado clásico, versátil y económico. Disponible en distintas alturas y calibres de alambre.",
-    descFull:"El alambrado de tejido romboidal es la solución clásica para delimitar terrenos, propiedades y predios. Versátil y económico, disponible en distintas alturas y calibres de alambre según el uso requerido. Se instala sobre postes de hormigón premoldeado propios. Ideal para uso residencial, rural y comercial." },
-  { nombre:"Tejido cuadrado (nervomalla)",
-    img:"assets/grilla2.png",
-    imgs:["assets/grilla2.png"],
-    estado:"stock",
-    desc:"Mayor rigidez y mejor estética que el romboidal. Muy usado en jardines y frentes.",
-    descFull:"El tejido cuadrado o nervomalla ofrece mayor rigidez estructural y una estética más prolija que el tejido romboidal. Muy utilizado en frentes de jardín, parques y perímetros donde se busca una buena terminación visual. Disponible en distintas alturas y combinable con postes y portones de fabricación propia." },
-  { nombre:"Olímpico / doble torsión",
-    img:"assets/grilla2.png",
-    imgs:["assets/grilla2.png"],
+    desc:"Alambrado Olímpico, calibre y ancho de rombo variable a pedido.",
+    descFull:"Alambraduki buenardopolis duraderanocich " },
+{ nombre:"Clásico",
+    img:"assets/Alambrado2.png",
+    imgs:["assets/Alambrado2.png","assets/Alambradoclasico1.png"],
     estado:"order",
     desc:"Alta resistencia y durabilidad. Recomendado para terrenos con desniveles o usos exigentes.",
     descFull:"El alambrado olímpico de doble torsión ofrece la mayor resistencia y durabilidad entre los tipos de tejido. Su estructura trenzada le permite adaptarse a terrenos con desniveles o irregularidades sin perder firmeza. Recomendado para usos más exigentes: quintas, campos, galpones y perímetros industriales. A pedido." },
 ];
 
 const SOLUCIONES = [
-  { nombre:"Pérgolas premoldeadas", ph:"pérgola" },
-  { nombre:"Alambrados y portones", ph:"alambrado" },
-  { nombre:"Baldosas", ph:"baldosa" },
-  { nombre:"Postes", ph:"poste" },
-  { nombre:"Parasoles", ph:"parasol" },
-  { nombre:"Bancos", ph:"banco" },
-  { nombre:"Topes para autos", ph:"tope" },
-  { nombre:"Soluciones a medida", ph:"a medida" },
+  { nombre:"Pérgolas premoldeadas",
+    img:"assets/pergola.png",
+    ph:"pérgola",
+    models:[
+      { nombre:"Pérgola Recta", img:"assets/pergola.png",
+        desc:"Pérgola premoldeada de hormigón. Resistente, durable y de bajo mantenimiento. Ideal para jardines y patios." },
+      { nombre:"Pérgola Arco", img:"assets/pergola-arco.png",
+        desc:"Diseño y fabricación a medida según las dimensiones y requerimientos de tu espacio." },
+    ]},
+  { nombre:"Portones",
+    img:"assets/Tranquera.png",
+    ph:"portón",
+    models:[
+      { nombre:"Tranquera", img:"assets/Tranquera.png",
+        desc:"Tranquera de Madera para cerramientos y divisiones." },
+    ]},
+  { nombre:"Baldosas",
+    img:"assets/grilla2.png",
+    ph:"baldosa",
+    models:[
+      { nombre:"Grilla", img:"assets/grilla2.png",
+        desc:"Grilla de hormigón para patios y espacios exteriores." },
+      { nombre:"Baldosa rectangular",
+        desc:"Formato rectangular, ideal para caminos, senderos y accesos." },
+    ]},
+  { nombre:"Postes",
+    ph:"poste",
+    img:"assets/triler.jpg",
+    models:[
+      { nombre:"Poste para premoldeados", img:"assets/triler.jpg",
+        desc:"Postes premoldeados para cercos de hormigón. Distintas alturas disponibles. Fabricación propia." },
+      { nombre:"Poste Olímpico", img:"assets/Alambrado4.png",
+        desc:"Postes Olímpicos de alta resistencia para alambrados y cercos." }
+    ]},
+  { nombre:"Parasoles",
+    img:"assets/Parasoles.png",
+    ph:"parasol",
+    models:[
+      { nombre:"Parasol de hormigón", img:"assets/Parasoles.png",
+        desc:"Parasoles para privacidad y diseño en fachadas y jardines. Fabricados a medida." },
+    ]},
+  { nombre:"Bancos",
+    img:"assets/Banco.jpg",
+    ph:"banco",
+    models:[
+      { nombre:"Banco Pampa", img:"assets/Banco.jpg",
+        desc:"Bancos de hormigón para espacios exteriores, parques y jardines." },
+    ]},
+  { nombre:"Topes para autos",
+    img:"assets/topeauto.png",
+    ph:"tope",
+    models:[
+      { nombre:"Tope Tortuga", img:"assets/topeauto.png",
+        desc:"Topes de hormigón para estacionamientos, garajes y accesos privados." },
+        {
+          nombre:"Tope Recto", img:"assets/tope-auto-recto.png",
+          desc:"Topes de hormigón con diseño recto, ideales para delimitar espacios de estacionamiento y proteger vehículos."
+        }
+    ]},
+  { nombre:"Soluciones a medida",
+    img:"assets/Postes-Chicos.png",
+    ph:"a medida",
+    models:[
+      { nombre:"Poste Sendero", img:"assets/Postes-Chicos.png",
+        desc:"Diseño y fabricación de elementos de hormigón premoldeado adaptados exactamente a las necesidades de tu proyecto." },
+    ]},
 ];
 
 const TRABAJOS = [
@@ -91,9 +149,13 @@ function renderCatalogo(){
   if(grid){
     grid.innerHTML = CATALOG.map((p, i) => {
       const [cls,label] = TAG[p.estado] || TAG.order;
+      const extras = p.imgs && p.imgs.length > 1 ? p.imgs.slice(1, 4) : [];
       return `<article class="card reveal flex flex-col cursor-pointer" onclick="openModal(${i})">
         <div class="card-media">
           <img src="${p.img}" alt="${p.nombre}" loading="lazy">
+          ${extras.length ? `<div class="card-thumbs-strip">
+            ${extras.map(src => `<div class="card-thumb-mini"><img src="${src}" alt="" loading="lazy"></div>`).join('')}
+          </div>` : ''}
           <div class="card-view-hint">${ICON_EYE} Ver detalles</div>
         </div>
         <div class="p-5 sm:p-6 flex flex-col gap-3 grow">
@@ -111,15 +173,20 @@ function renderCatalogo(){
   }
   const sol = document.getElementById('soluciones-grid');
   if(sol){
-    sol.innerHTML = SOLUCIONES.map(s => `
-      <a href="${waLink(s.nombre)}" target="_blank" rel="noopener"
-         class="card reveal flex flex-col group">
-        <div class="card-media" style="aspect-ratio:4/3"><div class="ph"><span>foto · ${s.ph}</span></div></div>
+    sol.innerHTML = SOLUCIONES.map((s, i) => `
+      <button onclick="openSolucionModal(${i})"
+         class="card reveal flex flex-col group cursor-pointer text-left w-full" style="border:0">
+        <div class="card-media" style="aspect-ratio:4/3">
+          ${s.img
+            ? `<img src="${s.img}" alt="${s.nombre}" loading="lazy">`
+            : `<div class="ph"><span>${s.ph}</span></div>`}
+          <div class="card-view-hint">${ICON_EYE} Ver modelos</div>
+        </div>
         <div class="px-4 py-3 flex items-center justify-between gap-2">
           <h4 class="text-base font-semibold" style="font-family:var(--font-display)">${s.nombre}</h4>
           <span class="text-[rgb(var(--sage))] transition-transform group-hover:translate-x-1">→</span>
         </div>
-      </a>`).join('');
+      </button>`).join('');
   }
 }
 
@@ -129,9 +196,13 @@ function renderAlambrados(){
   if(!grid) return;
   grid.innerHTML = ALAMBRADOS.map((p, i) => {
     const [cls,label] = TAG[p.estado] || TAG.order;
+    const extras = p.imgs && p.imgs.length > 1 ? p.imgs.slice(1, 4) : [];
     return `<article class="card reveal flex flex-col cursor-pointer" onclick="openModalAlambrado(${i})">
       <div class="card-media">
         <img src="${p.img}" alt="${p.nombre}" loading="lazy">
+        ${extras.length ? `<div class="card-thumbs-strip">
+          ${extras.map(src => `<div class="card-thumb-mini"><img src="${src}" alt="" loading="lazy"></div>`).join('')}
+        </div>` : ''}
         <div class="card-view-hint">${ICON_EYE} Ver detalles</div>
       </div>
       <div class="p-5 sm:p-6 flex flex-col gap-3 grow">
@@ -236,9 +307,44 @@ const ICON_WA = `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentCo
 
 /* ---------------- Modal de producto ---------------- */
 let _modalOpen = false;
+let _solModalOpen = false;
 
 function openModal(idx){ _showModal(CATALOG[idx]); }
 function openModalAlambrado(idx){ _showModal(ALAMBRADOS[idx]); }
+
+/* ---------------- Modal de categoría (Soluciones) ---------------- */
+function openSolucionModal(idx){
+  const sol = SOLUCIONES[idx];
+  if(!sol || !sol.models || !sol.models.length) return;
+  document.getElementById('sol-modal-title').textContent = sol.nombre;
+  const grid = document.getElementById('sol-modal-grid');
+  grid.innerHTML = sol.models.map(m => `
+    <div class="sol-model-card">
+      <div class="sol-model-img">
+        ${m.img
+          ? `<img src="${m.img}" alt="${m.nombre}" loading="lazy">`
+          : `<div class="ph"><span>${sol.ph}</span></div>`}
+      </div>
+      <div class="sol-model-info">
+        <h3 class="sol-model-name">${m.nombre}</h3>
+        ${m.desc ? `<p class="sol-model-desc">${m.desc}</p>` : ''}
+        <a href="${waLink(m.nombre)}" target="_blank" rel="noopener" class="btn btn-forest sol-model-btn">
+          ${ICON_WA} Consultar
+        </a>
+      </div>
+    </div>`).join('');
+  const overlay = document.getElementById('sol-modal');
+  overlay.classList.add('open');
+  overlay.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+  _solModalOpen = true;
+}
+
+function closeSolucionModal(){
+  document.getElementById('sol-modal').classList.remove('open');
+  document.body.style.overflow = '';
+  _solModalOpen = false;
+}
 
 function _showModal(p){
   if(!p) return;
@@ -298,7 +404,16 @@ function initModal(){
   document.getElementById('prod-modal').addEventListener('click', function(e){
     if(e.target === this) closeModal();
   });
-  document.addEventListener('keydown', e => { if(e.key === 'Escape' && _modalOpen) closeModal(); });
+  document.getElementById('sol-modal-close').addEventListener('click', closeSolucionModal);
+  document.getElementById('sol-modal').addEventListener('click', function(e){
+    if(e.target === this) closeSolucionModal();
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape'){
+      if(_modalOpen) closeModal();
+      if(_solModalOpen) closeSolucionModal();
+    }
+  });
 }
 
 /* ---------------- Formulario → WhatsApp ---------------- */

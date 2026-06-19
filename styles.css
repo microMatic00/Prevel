@@ -143,6 +143,22 @@ section{scroll-margin-top:84px}
 .modal-product-name{font-family:var(--font-display);font-weight:800;font-size:clamp(1.45rem,2.8vw,2.1rem);line-height:1.1;margin:0}
 .modal-desc-full{font-size:15.5px;line-height:1.72;color:rgb(var(--muted));margin:0}
 
+/* ---------- Card extra-images thumbnail strip ---------- */
+.card-thumbs-strip{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:28px 10px 8px;
+  display:flex;gap:5px;
+  background:linear-gradient(to top, rgba(20,26,18,.65) 0%, transparent 100%);
+  pointer-events:none;
+}
+.card-thumb-mini{
+  width:42px;height:30px;border-radius:6px;overflow:hidden;flex-shrink:0;
+  border:1.5px solid rgba(255,255,255,.35);
+  box-shadow:0 2px 6px rgba(0,0,0,.2);
+  opacity:.55;
+}
+.card-thumb-mini img{width:100%;height:100%;object-fit:cover;display:block}
+
 /* striped placeholder for missing photos */
 .ph{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center;
   background:repeating-linear-gradient(135deg, rgb(var(--concrete-2)) 0 14px, rgb(var(--concrete)) 14px 28px);
@@ -246,3 +262,22 @@ select.field option{color:#1a1f17}
 #twk .seg button[aria-pressed="true"]{background:#fff;color:rgb(var(--ink));box-shadow:0 1px 2px rgba(0,0,0,.12)}
 #twk input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:999px;background:rgba(0,0,0,.14);outline:none}
 #twk input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:15px;border-radius:50%;background:#fff;border:.5px solid rgba(0,0,0,.15);box-shadow:0 1px 3px rgba(0,0,0,.25);cursor:pointer}
+
+/* ---------- Solutions category modal ---------- */
+.sol-modal-box{max-width:960px}
+.sol-modal-inner{padding:32px}
+@media(max-width:599px){.sol-modal-inner{padding:20px 16px 28px}}
+.sol-modal-header{margin-bottom:24px}
+.sol-modal-title{font-family:var(--font-display);font-weight:800;font-size:clamp(1.6rem,3vw,2.4rem);
+  line-height:1.05;text-transform:uppercase;margin:6px 0 0}
+.sol-modal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.sol-model-card{background:#fff;border-radius:calc(var(--radius) - 6px);overflow:hidden;
+  border:1px solid rgba(26,31,23,.07);box-shadow:0 2px 12px rgba(26,31,23,.06);
+  display:flex;flex-direction:column}
+.sol-model-img{aspect-ratio:4/3;overflow:hidden;background:rgb(var(--concrete-2));position:relative}
+.sol-model-img img{width:100%;height:100%;object-fit:cover}
+.sol-model-img .ph{position:absolute;inset:0}
+.sol-model-info{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.sol-model-name{font-family:var(--font-display);font-weight:800;font-size:1.05rem;margin:0;line-height:1.2}
+.sol-model-desc{font-size:13.5px;line-height:1.6;color:rgb(var(--muted));margin:0;flex:1}
+.sol-model-btn{font-size:.82rem !important;padding:.6em 1.1em !important;align-self:flex-start;margin-top:4px}
