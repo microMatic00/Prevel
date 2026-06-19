@@ -451,9 +451,9 @@ function initNav(){
   const burger = document.getElementById('burger');
   const mnav = document.getElementById('mnav');
   const close = document.getElementById('mnav-close');
-  const open = ()=>{ mnav.classList.add('open'); document.body.style.overflow='hidden'; };
-  const shut = ()=>{ mnav.classList.remove('open'); document.body.style.overflow=''; };
-  burger?.addEventListener('click', open);
+  const open = ()=>{ mnav.classList.add('open'); burger?.classList.add('is-open'); document.body.style.overflow='hidden'; };
+  const shut = ()=>{ mnav.classList.remove('open'); burger?.classList.remove('is-open'); document.body.style.overflow=''; };
+  burger?.addEventListener('click', ()=>{ mnav.classList.contains('open') ? shut() : open(); });
   close?.addEventListener('click', shut);
   mnav?.querySelectorAll('a').forEach(a=>a.addEventListener('click', shut));
   // header shadow al scrollear

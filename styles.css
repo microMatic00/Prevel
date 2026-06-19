@@ -206,11 +206,34 @@ section{scroll-margin-top:84px}
 @media(prefers-reduced-motion:reduce){.wa-fab::after{animation:none}}
 
 /* ---------- Mobile nav ---------- */
-.mnav{position:fixed;inset:0;z-index:55;background:rgb(var(--forest-deep));
-  display:flex;flex-direction:column;padding:1.2rem;transform:translateX(100%);transition:transform .32s cubic-bezier(.2,.7,.2,1)}
-.mnav.open{transform:none}
-.mnav a{font-family:var(--font-display);font-weight:800;font-size:2rem;color:#fff;padding:.5rem 0;
-  border-bottom:1px solid rgba(255,255,255,.12)}
+.mnav{
+  position:fixed;inset:0;z-index:55;background:rgb(var(--forest-deep));
+  display:flex;flex-direction:column;padding:1.2rem 1.4rem;
+  transform:translateX(100%);opacity:0;
+  transition:transform .34s cubic-bezier(.2,.7,.2,1),opacity .28s ease;
+}
+.mnav.open{transform:none;opacity:1}
+.mnav > a:not(.btn){
+  font-family:var(--font-display);font-weight:800;
+  font-size:clamp(1.25rem,5.5vw,1.75rem);
+  color:#fff;padding:.55rem 0;
+  border-bottom:1px solid rgba(255,255,255,.12);
+  display:block;
+  opacity:0;transform:translateX(24px);
+  transition:opacity .35s ease,transform .35s cubic-bezier(.2,.7,.2,1),color .18s ease,padding-left .22s ease;
+}
+.mnav > a:not(.btn):hover{color:rgb(var(--sage));padding-left:.55rem}
+.mnav.open > a:not(.btn){opacity:1;transform:none}
+.mnav.open > a:nth-child(2){transition-delay:.07s}
+.mnav.open > a:nth-child(3){transition-delay:.12s}
+.mnav.open > a:nth-child(4){transition-delay:.17s}
+.mnav.open > a:nth-child(5){transition-delay:.22s}
+.mnav.open > a:nth-child(6){transition-delay:.27s}
+.mnav .btn{
+  font-family:var(--font-display);font-weight:700;
+  font-size:clamp(.78rem,3.8vw,.9rem);
+  border-bottom:none;padding:.76em 1.2em;
+}
 
 /* ---------- Form fields ---------- */
 .field{width:100%;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.18);
@@ -231,6 +254,18 @@ select.field option{color:#1a1f17}
 .nav-link::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:rgb(var(--sage));transition:right .25s ease}
 .nav-link:hover{color:rgb(var(--sage))}
 .nav-link:hover::after{right:0}
+
+/* ---------- Burger icon ---------- */
+#burger{transition:background .18s ease,border-color .18s ease}
+#burger:hover{background:rgba(26,31,23,.08);border-color:rgba(26,31,23,.32)}
+.bline{
+  transform-box:fill-box;
+  transform-origin:center;
+  transition:transform .32s cubic-bezier(.2,.7,.2,1),opacity .25s ease;
+}
+#burger.is-open .b1{transform:translateY(6px) rotate(45deg)}
+#burger.is-open .b2{opacity:0;transform:scaleX(0)}
+#burger.is-open .b3{transform:translateY(-6px) rotate(-45deg)}
 
 /* ---------- Specs strip ---------- */
 .spec{display:flex;flex-direction:column;gap:.15rem}

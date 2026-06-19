@@ -47,7 +47,11 @@ tailwind.config = {
     <div class="flex items-center gap-3">
       <a data-wa class="btn btn-wa hidden sm:inline-flex text-sm" target="_blank" rel="noopener">WhatsApp</a>
       <button id="burger" class="lg:hidden w-11 h-11 grid place-items-center rounded-full border-2 border-ink/15" aria-label="Abrir menú">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <svg class="burger-svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="overflow:visible">
+          <line class="bline b1" x1="3" y1="6" x2="21" y2="6"/>
+          <line class="bline b2" x1="3" y1="12" x2="21" y2="12"/>
+          <line class="bline b3" x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
       </button>
     </div>
   </div>
